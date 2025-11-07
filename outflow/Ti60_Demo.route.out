@@ -1,0 +1,836 @@
+WARNING  : No ports matched 'dsi_refclk_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:18] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:18] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'clk_pixel_2x'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:28] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:28] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'clk_54m'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:33] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:33] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:37] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
+WARNING  : No clocks matched 'csi_rxc_i'
+WARNING  : No clocks matched 'csi_rxc_i'
+WARNING  : No clocks matched 'cmos_pclk'
+WARNING  : No clocks matched 'cmos_pclk'
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:73] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:73] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:73] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:74] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:74] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:74] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:75] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:75] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:75] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:76] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:76] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:76] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:77] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:77] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:77] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:78] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:78] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:78] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:79] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:79] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:79] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:80] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:80] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:80] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:81] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:81] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:81] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:82] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:82] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:82] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:83] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:83] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:83] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:84] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:84] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:84] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:85] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:85] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:85] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:86] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:86] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:86] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:87] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:87] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:87] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:88] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:88] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:88] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:89] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:89] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:89] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:90] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:90] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:90] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:91] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:91] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:91] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:92] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:92] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:92] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:576] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:576] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:577] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:577] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:578] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:578] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:578] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:579] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:579] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:579] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:580] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:580] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:580] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:581] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:581] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:581] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:582] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:582] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:583] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:583] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:584] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:584] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:585] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:585] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:586] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:586] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:586] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:587] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:587] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:587] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:588] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:588] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:588] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:589] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:589] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:589] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:590] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:590] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:591] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:591] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Router Setup
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : [Setup Parallel Routing Scheduler]
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Route Circuit with 32 threads
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Beneficial skew enabled! Optimizing clock skews ... 
+INFO     : Non-legalized beneficial skew improved geomean CPD by 0.90% (from 3340ps to 3310ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 1761ps to 1761ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 3973ps to 3973ps)
+INFO     : CSS improved CPD of clock tac_clk by -1.51% (from 1854ps to 1882ps)
+INFO     : CSS improved CPD of clock twd_clk by 5.18% (from 2451ps to 2324ps)
+INFO     : CSS improved CPD of clock clk_sys by 0.00% (from 8161ps to 8161ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 5352ps to 5352ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 0.66% (from 3340ps to 3318ps in 5 iterations and 1.4 sec)
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Overridding delay budgets for 545 synchronizer-related pins
+
+INFO     : Iter  1: overlap=73038   heapops=6726981    (0%) cpd=2324  frr=1.00  msec=5155
+INFO     : [Setup Delay Budgets | 1041.5 ms]
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Hold Fixing
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Total min wire delay:  11592152
+INFO     : Hold fix wire delay:         55
+INFO     : Hold fix delay ratio:     0.00%
+INFO     : Pins requiring hold fix:  0.00%
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Iter  2: overlap=35651   heapops=5806377    (24%) cpd=2359  frr=1.02  msec=1557
+INFO     : Iter  3: overlap=23429   heapops=4976511    (41%) cpd=2359  frr=1.02  msec=1289
+INFO     : Iter  4: overlap=15928   heapops=4290369    (49%) cpd=2359  frr=1.02  msec=1186
+INFO     : Iter  5: overlap=9890    heapops=3483252    (58%) cpd=2355  frr=1.01  msec=1078
+INFO     : Iter  6: overlap=5657    heapops=2624262    (66%) cpd=2355  frr=1.01  msec=944
+INFO     : Iter  7: overlap=3111    heapops=1882528    (71%) cpd=2355  frr=1.01  msec=798
+INFO     : Iter  8: overlap=1431    heapops=1216390    (76%) cpd=2355  frr=1.01  msec=642
+INFO     : Iter  9: overlap=574     heapops=675661     (80%) cpd=2403  frr=1.03  msec=501
+INFO     : [Rebuild Parallel Routing Scheduler]
+INFO     : Iter 10: overlap=169     heapops=377280     (81%) cpd=2355  frr=1.01  msec=608
+INFO     : Iter 11: overlap=43      heapops=211585     (82%) cpd=2416  frr=1.04  msec=339
+INFO     : Iter 12: overlap=12      heapops=152957     (82%) cpd=2355  frr=1.01  msec=293
+INFO     : Iter 13: overlap=2       heapops=143469     (83%) cpd=2373  frr=1.02  msec=300
+INFO     : Iter 14: overlap=1       heapops=141806     (83%) cpd=2372  frr=1.02  msec=319
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Beneficial skew enabled! Optimizing clock skews ... 
+INFO     : Non-legalized beneficial skew improved geomean CPD by 0.00% (from 3612ps to 3612ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 1968ps to 1968ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4246ps to 4246ps)
+INFO     : CSS improved CPD of clock tac_clk by 0.25% (from 1990ps to 1985ps)
+INFO     : CSS improved CPD of clock twd_clk by 0.13% (from 2373ps to 2370ps)
+INFO     : CSS improved CPD of clock clk_sys by 0.00% (from 8556ps to 8556ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 6580ps to 6580ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 0.08% (from 3612ps to 3609ps in 1 iterations and 1.8 sec)
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Iter 15: overlap=0       heapops=140935     (83%) cpd=2370  frr=1.02  msec=2102
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing Result
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing Succeeded in 19.28 seconds taking 15 iterations! 
+INFO     : 
+INFO     : First iteration critical path delay = 2.324 ns 
+INFO     : Last iteration critical path delay  = 2.370 ns (ratio = 1.02)
+INFO     : Max Routing Heap Size = 5,836
+INFO     : Routing trace written to file 'C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.troutingtraces' 
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing took 34.8154 seconds.
+INFO     : 	Routing took 56.1562 seconds (approximately) in total CPU time.
+INFO     : Routing virtual memory usage: begin = 354.516 MB, end = 500.724 MB, delta = 146.208 MB
+INFO     : 	Routing peak virtual memory usage = 657.676 MB
+INFO     : Routing resident set memory usage: begin = 352.78 MB, end = 505.436 MB, delta = 152.656 MB
+INFO     : 	Routing peak resident set memory usage = 617.104 MB
+           ***** Beginning stage final timing analysis ... *****
+WARNING  : No ports matched 'dsi_refclk_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:18] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:18] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'clk_pixel_2x'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:28] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:28] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'clk_54m'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:33] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:33] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:37] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
+WARNING  : No clocks matched 'csi_rxc_i'
+WARNING  : No clocks matched 'csi_rxc_i'
+WARNING  : No clocks matched 'cmos_pclk'
+WARNING  : No clocks matched 'cmos_pclk'
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:73] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:73] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:73] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:74] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:74] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:74] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:75] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:75] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:75] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:76] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:76] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:76] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:77] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:77] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:77] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:78] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:78] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:78] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:79] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:79] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:79] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:80] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:80] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:80] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:81] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:81] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:81] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:82] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:82] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:82] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:83] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:83] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:83] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:84] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:84] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:84] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:85] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:85] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:85] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:86] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:86] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:86] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:87] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:87] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:87] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:88] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:88] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:88] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:89] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:89] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:89] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:90] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:90] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:90] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:91] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:91] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:91] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:92] No clocks matched 'cmos_pclk'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:92] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:92] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:576] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:576] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:577] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:577] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:578] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:578] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:578] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:579] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:579] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:579] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:580] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:580] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:580] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:581] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:581] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:581] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:582] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:582] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:583] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:583] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:584] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:584] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:585] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:585] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:586] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:586] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:586] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:587] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:587] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:587] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:588] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:588] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:588] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:589] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:589] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:589] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:590] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:590] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:591] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:591] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
+Maximum possible analyzed clocks frequency
+ Clock Name  Period (ns)  Frequency (MHz)     Edge
+ tdqss_clk      2.078        481.232         (R-R)
+ core_clk       4.356        229.568         (R-R)
+ tac_clk        2.095        477.327         (R-R)
+ twd_clk        2.448        408.497         (R-R)
+ clk_sys        8.666        115.393         (R-R)
+ clk_pixel      6.690        149.477         (R-R)
+
+Geomean max period: 3.730
+
+Setup (Max) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+   tdqss_clk        tdqss_clk           2.604           0.526            (R-R)
+   tdqss_clk        core_clk            2.604           1.999            (R-R)
+   core_clk         tdqss_clk           2.604           1.498            (R-R)
+   core_clk         core_clk            5.208           0.852            (R-R)
+   core_clk         tac_clk             2.604           2.238            (R-R)
+   core_clk         twd_clk             0.541           0.292            (R-R)
+   tac_clk          core_clk            2.604           2.094            (R-R)
+   tac_clk          tac_clk             2.604           0.509            (R-R)
+   twd_clk          twd_clk             2.604           0.156            (R-R)
+   clk_sys          clk_sys            10.417           1.751            (R-R)
+   clk_pixel        clk_pixel          13.441           6.751            (R-R)
+
+Hold (Min) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+   tdqss_clk        tdqss_clk           0.000           0.067            (R-R)
+   tdqss_clk        core_clk            0.000           0.150            (R-R)
+   core_clk         tdqss_clk           0.000           0.076            (R-R)
+   core_clk         core_clk            0.000           0.030            (R-R)
+   core_clk         tac_clk             0.000           0.046            (R-R)
+   core_clk         twd_clk            -1.883           2.016            (R-R)
+   tac_clk          core_clk            0.000           0.159            (R-R)
+   tac_clk          tac_clk             0.000           0.028            (R-R)
+   twd_clk          twd_clk             0.000           0.041            (R-R)
+   clk_sys          clk_sys             0.000           0.027            (R-R)
+   clk_pixel        clk_pixel           0.000           0.080            (R-R)
+
+INFO     : Write Timing Report to "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow\Ti60_Demo.timing.rpt" ...
+INFO     : final timing analysis took 36.7508 seconds.
+INFO     : 	final timing analysis took 31.4531 seconds (approximately) in total CPU time.
+INFO     : final timing analysis virtual memory usage: begin = 578.588 MB, end = 693.564 MB, delta = 114.976 MB
+INFO     : 	final timing analysis peak virtual memory usage = 694.868 MB
+INFO     : final timing analysis resident set memory usage: begin = 579.696 MB, end = 683.58 MB, delta = 103.884 MB
+INFO     : 	final timing analysis peak resident set memory usage = 684.652 MB
+           ***** Ending stage final timing analysis *****
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully Read in Verific binary Netlist dump file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.vdb".
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(11): Input/inout port clk_24m is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(12): Input/inout port clk_25m is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(21): Input/inout port clk_pixel_2x is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(22): Input/inout port clk_pixel_10x is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(30): Input/inout port dsi_refclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(31): Input/inout port dsi_byteclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(32): Input/inout port dsi_serclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(33): Input/inout port dsi_txcclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(60): Input/inout port clk_lvds_1x is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(61): Input/inout port clk_lvds_7x is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(62): Input/inout port clk_27m is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(63): Input/inout port clk_54m is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(97): Input/inout port i_dqs_n_hi[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(98): Input/inout port i_dqs_n_lo[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(121): Input/inout port csi_ctl0_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(125): Input/inout port csi_ctl1_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(129): Input/inout port csi_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(156): Input/inout port csi_rxd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(157): Input/inout port csi_rxd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(158): Input/inout port csi_rxd1_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(165): Input/inout port csi_rxd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(166): Input/inout port csi_rxd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(167): Input/inout port csi_rxd2_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(174): Input/inout port csi_rxd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(175): Input/inout port csi_rxd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(176): Input/inout port csi_rxd3_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(235): Input/inout port dsi_txd0_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(236): Input/inout port dsi_txd0_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(237): Input/inout port dsi_txd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(238): Input/inout port dsi_txd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(239): Input/inout port dsi_txd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(240): Input/inout port dsi_txd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(241): Input/inout port dsi_txd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(242): Input/inout port dsi_txd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(261): Input/inout port cmos_sdat_IN is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(266): Input/inout port cmos_pclk is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(267): Input/inout port cmos_vsync is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(268): Input/inout port cmos_href is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(269): Input/inout port cmos_data[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(270): Input/inout port cmos_ctl1 is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(320): Input/inout port lcd_tp_sda_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(324): Input/inout port lcd_tp_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(328): Input/inout port lcd_tp_int_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(348): Input/inout port lcd_b7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(349): Input/inout port lcd_g7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v(350): Input/inout port lcd_r7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Mean_Filter_3x3/mult_27 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance mult_203 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Mean_Filter_3x3/mult_28 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Mean_Filter_3x3/mult_29 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Auto_White_Balance_Fixed/mult_126 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Auto_White_Balance_Fixed/mult_127 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Auto_White_Balance_Fixed/mult_128 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_224 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_225 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_227 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_229 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_231 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_233 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_235 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_237 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_239 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_241 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_242 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_244 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_246 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_248 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_250 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_252 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_254 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_256 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_258 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_259 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_261 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_263 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_265 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_267 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_269 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_271 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_273 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_313 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_314 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_316 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_318 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_322 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_324 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_326 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_328 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_330 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_331 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_333 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_335 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_339 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_341 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_343 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_345 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_347 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_348 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_350 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_352 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_356 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_358 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_360 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_VIP_Adaptive_Bilateral_Gaussian_Fusion/mult_362 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/mult_46 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/mult_47 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/mult_48 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_SpecularRemoval/mult_360_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/u_rgb2yuv/mult_8 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/u_rgb2yuv/mult_7 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/u_rgb2yuv/mult_6 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_SpecularRemoval/mult_364_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/mult_361 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_SpecularRemoval/mult_368_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/mult_365 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_SpecularRemoval/mult_369 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/mult_46 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/mult_47 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/mult_48 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_Combine_SpecularRemoval/mult_360_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/u_rgb2yuv/mult_8 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/u_rgb2yuv/mult_7 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/u_rgb2yuv/mult_6 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_Combine_SpecularRemoval/mult_364_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/mult_361 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_Combine_SpecularRemoval/mult_368_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/mult_365 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_Combine_SpecularRemoval/mult_369 is permanently disabled [VDB-8002]
+WARNING  : Found 179 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0655745 seconds.
+INFO     : 	VDB Netlist Checker took 0.109375 seconds (approximately) in total CPU time.
+INFO     : VDB Netlist Checker virtual memory usage: begin = 553.788 MB, end = 553.788 MB, delta = 0 MB
+INFO     : 	VDB Netlist Checker peak virtual memory usage = 694.868 MB
+INFO     : VDB Netlist Checker resident set memory usage: begin = 562.028 MB, end = 562.028 MB, delta = 0 MB
+INFO     : 	VDB Netlist Checker peak resident set memory usage = 684.652 MB
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.interface.csv"
+INFO     : Net cmos_pclk promoted to global due to interface constraints.
+INFO     : Net clk_pixel_10x promoted to global due to interface constraints.
+INFO     : Net clk_lvds_7x promoted to global due to interface constraints.
+INFO     : Net clk_lvds_1x promoted to global due to interface constraints.
+INFO     : Net clk_27m promoted to global due to interface constraints.
+INFO     : Net dsi_serclk_i promoted to global due to interface constraints.
+INFO     : Net dsi_byteclk_i promoted to global due to interface constraints.
+INFO     : Net dsi_txcclk_i promoted to global due to interface constraints.
+INFO     : Found 0 constant generator nets.
+INFO     : Pass 0: Swept away 0 nets with no fanout.
+INFO     : logical_block #0(clk_24m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #1(clk_25m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #5(clk_pixel_2x) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #9(dsi_refclk_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #33(clk_54m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #149(i_dqs_n_hi[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #150(i_dqs_n_hi[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #151(i_dqs_n_lo[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #152(i_dqs_n_lo[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #171(csi_ctl0_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #174(csi_ctl1_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #177(csi_scl_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #202(csi_rxd1_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #203(csi_rxd1_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #204(csi_rxd1_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #205(csi_rxd1_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #206(csi_rxd1_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #207(csi_rxd1_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #208(csi_rxd1_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #209(csi_rxd1_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #210(csi_rxd1_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #211(csi_rxd1_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #215(csi_rxd2_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #216(csi_rxd2_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #217(csi_rxd2_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #218(csi_rxd2_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #219(csi_rxd2_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #220(csi_rxd2_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #221(csi_rxd2_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #222(csi_rxd2_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #223(csi_rxd2_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #224(csi_rxd2_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #228(csi_rxd3_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #229(csi_rxd3_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #230(csi_rxd3_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #231(csi_rxd3_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #232(csi_rxd3_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #233(csi_rxd3_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #234(csi_rxd3_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #235(csi_rxd3_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #236(csi_rxd3_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #237(csi_rxd3_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #310(dsi_txd0_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #311(dsi_txd0_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #312(dsi_txd1_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #313(dsi_txd1_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #314(dsi_txd2_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #315(dsi_txd2_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #316(dsi_txd3_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #317(dsi_txd3_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #329(cmos_sdat_IN) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #333(cmos_vsync) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #334(cmos_href) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #335(cmos_data[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #336(cmos_data[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #337(cmos_data[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #338(cmos_data[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #339(cmos_data[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #340(cmos_data[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #341(cmos_data[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #342(cmos_data[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #343(cmos_ctl1) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #441(lcd_tp_sda_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #444(lcd_tp_scl_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #447(lcd_tp_int_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #502(lcd_b7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #503(lcd_b7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #504(lcd_b7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #505(lcd_b7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #506(lcd_b7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #507(lcd_b7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #508(lcd_b7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #509(lcd_b7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #510(lcd_g7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #511(lcd_g7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #512(lcd_g7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #513(lcd_g7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #514(lcd_g7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #515(lcd_g7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #516(lcd_g7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #517(lcd_g7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #518(lcd_r7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #519(lcd_r7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #520(lcd_r7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #521(lcd_r7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #522(lcd_r7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #523(lcd_r7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #524(lcd_r7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #525(lcd_r7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : Pass 0: Swept away 89 blocks with no fanout.
+INFO     : Pass 1: Swept away 0 nets with no fanout.
+INFO     : Pass 1: Swept away 0 blocks with no fanout.
+INFO     : Swept away 0 nets and 89 blocks in total.
+INFO     : Removed 0 LUT buffers
+INFO     : Sweept away 89 nodes
+INFO     : Successfully created VPR logical netlist from Verific binary DataBase file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.vdb".
+INFO     : Netlist pre-processing took 0.686436 seconds.
+INFO     : 	Netlist pre-processing took 0.703125 seconds (approximately) in total CPU time.
+INFO     : Netlist pre-processing virtual memory usage: begin = 492.252 MB, end = 606.244 MB, delta = 113.992 MB
+INFO     : 	Netlist pre-processing peak virtual memory usage = 694.868 MB
+INFO     : Netlist pre-processing resident set memory usage: begin = 500.752 MB, end = 613.1 MB, delta = 112.348 MB
+INFO     : 	Netlist pre-processing peak resident set memory usage = 684.652 MB
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Load Global Network took 0.429676 seconds.
+INFO     : 	Load Global Network took 0.15625 seconds (approximately) in total CPU time.
+INFO     : Load Global Network virtual memory usage: begin = 606.244 MB, end = 606.22 MB, delta = -0.024 MB
+INFO     : 	Load Global Network peak virtual memory usage = 694.868 MB
+INFO     : Load Global Network resident set memory usage: begin = 613.1 MB, end = 613.172 MB, delta = 0.072 MB
+INFO     : 	Load Global Network peak resident set memory usage = 684.652 MB
+INFO     : Reading D:/FPGA/arch/.\rr_pb_hier_mapping.xml
+INFO     : Read proto netlist file C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/work_pnr\Ti60_Demo.net_proto
+INFO     : Read proto netlist for file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/work_pnr\Ti60_Demo.net_proto" took 0.055 seconds
+INFO     : Setup net and block data structure took 0.418 seconds
+INFO     : Reading core interface constraints file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.interface.csv"
+INFO     : Packed netlist loading took 1.16968 seconds.
+INFO     : 	Packed netlist loading took 0.90625 seconds (approximately) in total CPU time.
+INFO     : Packed netlist loading virtual memory usage: begin = 606.244 MB, end = 623.5 MB, delta = 17.256 MB
+INFO     : 	Packed netlist loading peak virtual memory usage = 694.868 MB
+INFO     : Packed netlist loading resident set memory usage: begin = 613.1 MB, end = 629.808 MB, delta = 16.708 MB
+INFO     : 	Packed netlist loading peak resident set memory usage = 684.652 MB
+           ***** Ending stage packed netlist loading *****
+           
+INFO     : Run checks after load placement.
+INFO     : Reading core interface constraints file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.interface.csv"
+WARNING  : Clock net led_o[5] should not drive a normal pad, led_o[5]. Clock should only drive clkout pads defined in Interface Designer.
+INFO     : Successfully loaded placement data from "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.place".
+           ***** Beginning stage bitstream generation ... *****
+INFO     : Reading core interface constraints file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/outflow/Ti60_Demo.interface.csv"
+INFO     : Finished writing bitstream file C:/Users/admin/Desktop/Ti60F225_11.0/Ti60F225_AD2020_HDMI_Display_1.0/work_pnr\Ti60_Demo.lbf.
+INFO     : Bitstream generation took 2.26552 seconds.
+INFO     : 	Bitstream generation took 2.1875 seconds (approximately) in total CPU time.
+INFO     : Bitstream generation virtual memory usage: begin = 587.588 MB, end = 738.308 MB, delta = 150.72 MB
+INFO     : 	Bitstream generation peak virtual memory usage = 738.308 MB
+INFO     : Bitstream generation resident set memory usage: begin = 594.08 MB, end = 746.072 MB, delta = 151.992 MB
+INFO     : 	Bitstream generation peak resident set memory usage = 746.072 MB
+           ***** Ending stage bitstream generation *****
+           
+INFO     : The entire flow of EFX_PNR took 215.033 seconds.
+INFO     : 	The entire flow of EFX_PNR took 347.609 seconds (approximately) in total CPU time.
+INFO     : The entire flow of EFX_PNR virtual memory usage: begin = 19.728 MB, end = 737.82 MB, delta = 718.092 MB
+INFO     : 	The entire flow of EFX_PNR peak virtual memory usage = 738.308 MB
+INFO     : The entire flow of EFX_PNR resident set memory usage: begin = 19.884 MB, end = 745.616 MB, delta = 725.732 MB
+INFO     : 	The entire flow of EFX_PNR peak resident set memory usage = 746.08 MB

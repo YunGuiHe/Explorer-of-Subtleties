@@ -1,0 +1,1737 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 24, 2023 14:48:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2023 10:00:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2023 10:09:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2023 14:40:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 14:52:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 15:52:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:01:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:06:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:12:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:19:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:32:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:35:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:47:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:48:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:54:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:02:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:10:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:16:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:24:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:33:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 18:02:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:00:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'delay_reg' (VERI-1063) (D:\FPGA_learning\Efinity_Project\Ti60F225_AD2020\Ti60F225_AD2020_1280x720@30_HDMI_BasicISP\example_top.v:1045)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:02:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:05:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:12:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:17:29
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'R0_FIFO_32' (VERI-1063) (D:\FPGA_learning\Efinity_Project\Ti60F225_AD2020\Ti60F225_AD2020_1280x720@30_HDMI_BasicISP\src\axi\axi4_ctrl.v:445)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:17:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:23:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:28:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:28:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:34:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:40:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:43:56
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'bad_dot_improve' (VERI-1063) (D:\FPGA_learning\Efinity_Project\Ti60F225_AD2020\Ti60F225_AD2020_1280x720@30_HDMI_BasicISP\example_top.v:1078)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:44:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:53:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:56:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:02:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:04:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:18:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:25:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:28:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:38:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:45:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:52:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 09:26:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 09:26:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 09:28:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 10:57:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 11:12:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 11:17:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:29:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:34:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:39:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:39:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:58:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:06:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:14:01
+///////////////////////////////////
+
+[EFX-0202 ERROR] Net 'w_csi_rx_clk' has multiple drivers. (D:\temp_colorbar\Ti60F225_AD2020_HDMI_Display\example_top.v:673)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:15:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:22:12
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] overwriting previous definition of module 'Row_Line_Counter' (VERI-1206) (D:\temp_colorbar\Ti60F225_AD2020_HDMI_Display\Row_Line_Counter.v:84)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:22:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:43:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:51:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:56:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 12:00:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 12:02:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 12:05:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 12:08:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 18:02:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 19:41:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Auto_White_Balance' (VERI-1063) (D:\Application_Download\Efinity_Project\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v:1275)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 19:44:49
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Auto_White_Balance' (VERI-1063) (D:\Application_Download\Efinity_Project\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v:1275)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 19:46:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 19:58:10
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Auto_White_Balance_Fixed' (VERI-1063) (D:\Application_Download\Efinity_Project\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v:1274)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:00:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:08:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Auto_White_Balance_Fixed' (VERI-1063) (D:\Application_Download\Efinity_Project\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v:1274)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:11:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:23:33
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Auto_White_Balance_Fixed' (VERI-1063) (D:\Application_Download\Efinity_Project\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v:1274)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:24:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 13:50:42
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Auto_White_Balance_Fixed' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_AD2020_HDMI_Display_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1274)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 13:51:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 14:10:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 14:16:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 14:27:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 14:37:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 14:41:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 14:51:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:00:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:10:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:16:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:39:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:42:29
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] ANSI port 'uart_rx_i' cannot be redeclared (VERI-2285) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:259)
+[EFX-0010 VERI-ERROR] ANSI port 'uart_tx_o' cannot be redeclared (VERI-2285) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:260)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1668)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:44:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:51:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:56:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:49:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:53:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 17:03:01
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'left_mode[2]' is constantly driven from multiple places (VDB-1000) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\uart_menu_controller.v:346)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\uart_menu_controller.v:381)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 17:07:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 17:19:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 19:00:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 19:08:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 19:16:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 19:21:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] illegal operation with real number (VERI-1044) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\VIP_Auto_White_Balance_Fixed.v:338)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 19:26:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 19:28:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 19:33:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 19:41:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 13:44:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 13:57:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 14:05:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 14:18:50
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'image_denoise_filter' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1384)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 14:19:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 14:25:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 15:37:36
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:218)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:279)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:313)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:329)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:365)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:379)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:410)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:436)
+[EFX-0010 VERI-ERROR] module 'VIP_RAW8_RGB888' is ignored due to previous errors (VERI-1072) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Bayer2RGB\VIP_RAW8_RGB888.v:545)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 15:41:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 15:46:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:05:57
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Auto_Exposure' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1361)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:06:42
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Auto_Exposure' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1361)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:07:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_AE_To_I2C_Bridge' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1379)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:07:25
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'char_rom_ae' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\osd_text_overlay.v:207)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:09:24
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'char_rom_ae' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\osd_text_overlay.v:206)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:14:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:41:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:42:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:50:55
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Adaptive_Denoise' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1484)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 16:51:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 17:22:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 17:28:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 17:32:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 19:21:16
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'SpecularRemoval_Smooth_V4' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1531)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 19:21:34
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'RGB2YUV_Optimized' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\SpecularRemoval_Smooth_V4.v:72)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 19:21:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 07, 2025 19:34:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 08, 2025 10:45:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 11:46:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 11:47:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 11:48:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 11:56:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 12:37:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 12:42:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 13:11:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 13:20:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 13:47:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 14:14:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 14:45:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 15:03:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 15:21:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 15:47:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 15:56:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 16:34:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 17:21:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 18:17:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 18:24:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 18:33:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 18:34:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 18:35:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 18:46:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 18:58:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 19:13:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 12, 2025 19:21:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 16:42:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 16:50:21
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ''' (VERI-1137) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\AE\VIP_Auto_Exposure.v:92)
+[EFX-0010 VERI-ERROR] module 'VIP_Auto_Exposure' is ignored due to previous errors (VERI-1072) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\AE\VIP_Auto_Exposure.v:831)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 16:52:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:01:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:10:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:17:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:21:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:28:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:33:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:46:10
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'bad_dot_improve' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1220)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:48:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:58:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 18:43:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 19:08:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 15:04:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 16:13:47
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Sharpening' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1862)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 16:14:08
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'line_buffer_r' needs 2 dimensions (VERI-1131) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Sharpening\VIP_Sharpening.v:110)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Sharpening\VIP_Sharpening.v:110)
+[EFX-0010 VERI-ERROR] 'line_buffer_g' needs 2 dimensions (VERI-1131) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Sharpening\VIP_Sharpening.v:111)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Sharpening\VIP_Sharpening.v:111)
+[EFX-0010 VERI-ERROR] 'line_buffer_b' needs 2 dimensions (VERI-1131) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Sharpening\VIP_Sharpening.v:112)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Sharpening\VIP_Sharpening.v:112)
+[EFX-0010 VERI-ERROR] module 'VIP_Sharpening' is ignored due to previous errors (VERI-1072) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Sharpening\VIP_Sharpening.v:393)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 16:17:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 16:21:02
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 16:26:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 16:36:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 16:56:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 17:01:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 17:10:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 17:21:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 18:34:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 18:46:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 19:04:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 19:16:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 19:22:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 19:51:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 14:39:29
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'VIP_Wiener_Denoise_Simple' (VERI-1063) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1526)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 14:39:57
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Denoise_Simple.v:204)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Denoise_Simple.v:286)
+[EFX-0010 VERI-ERROR] module 'VIP_Wiener_Denoise_Simple' is ignored due to previous errors (VERI-1072) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Denoise_Simple.v:350)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 14:41:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 14:53:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 15:01:02
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 15:07:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 15:37:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 15:47:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 15:53:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 16:02:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 16:11:37
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'data_in' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Filter_Optimized.v:60)
+[EFX-0010 VERI-ERROR] cannot find port 'data_in' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Filter_Optimized.v:65)
+[EFX-0010 VERI-ERROR] cannot find port 'data_in' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Filter_Optimized.v:70)
+[EFX-0010 VERI-ERROR] cannot find port 'data_in' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Filter_Optimized.v:75)
+[EFX-0010 VERI-ERROR] cannot find port 'data_in' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Filter_Optimized.v:80)
+[EFX-0010 VERI-ERROR] cannot find port 'data_in' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Denoise\VIP_Wiener_Filter_Optimized.v:85)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 16:14:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 16:21:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 16:28:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 16:35:08
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'debug_state' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1399)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 16:36:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 19, 2025 16:42:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 15:25:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 16:02:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 16:32:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 16:33:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 16:40:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 16:44:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 16:48:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 16:52:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 17:04:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 17:07:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 17:10:02
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 17:17:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 17:21:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 23, 2025 17:35:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 20:32:02
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 20:48:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 17:18:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 30, 2025 15:32:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 13:28:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 13:43:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 13:48:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 14:14:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 14:24:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 14:35:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 14:44:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 14:50:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 14:59:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:06:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:12:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:17:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:31:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:37:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:45:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:02:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:07:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:23:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:48:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:58:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:03:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:15:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:26:42
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'uart_tx_o' is constantly driven from multiple places (VDB-1000) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:470)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1569)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:27:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'uart_tx_o' is constantly driven from multiple places (VDB-1000) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:470)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1569)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:31:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:02:56
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'ob_black_level' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1523)
+[EFX-0010 VERI-ERROR] cannot find port 'ob_valid' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1524)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:04:51
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'ob_black_level' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1523)
+[EFX-0010 VERI-ERROR] cannot find port 'ob_valid' on this module (VERI-1010) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1524)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:08:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:07:17
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '.' (VERI-1137) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1730)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:2381)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:07:35
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '.' (VERI-1137) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:1730)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (C:\Users\yunhe\Desktop\FPGA\project\Ti60F225_A2020_1.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:2381)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:08:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:12:05
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '/' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:465)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\example_top.v:2190)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:12:58
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe6' (VERI-2607) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\SpecularRemoval_Smooth_V4.v:4)
+[EFX-0010 VERI-ERROR] module 'SpecularRemoval_Smooth_V4' is ignored due to previous errors (VERI-1072) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\SpecularRemoval_Smooth_V4.v:250)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:13:42
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe6' (VERI-2607) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\SpecularRemoval_Smooth_V4.v:4)
+[EFX-0010 VERI-ERROR] module 'SpecularRemoval_Smooth_V4' is ignored due to previous errors (VERI-1072) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\SpecularRemoval_Smooth_V4.v:250)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:14:27
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe5' (VERI-2607) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:4)
+[EFX-0010 VERI-ERROR] syntax error near 'module' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:7)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'module' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:7)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:28)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:28)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:14:51
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe5' (VERI-2607) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:4)
+[EFX-0010 VERI-ERROR] syntax error near 'module' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:7)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'module' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:7)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:28)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:28)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:15:45
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe5' (VERI-2607) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:4)
+[EFX-0010 VERI-ERROR] syntax error near 'module' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:7)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'module' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:7)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:28)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2YUV_Optimized.v:28)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:17:49
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe5' (VERI-2607) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:4)
+[EFX-0010 VERI-ERROR] syntax error near 'module' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:7)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'module' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:7)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:27)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:27)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:25:19
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe5' (VERI-2607) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:4)
+[EFX-0010 VERI-ERROR] syntax error near 'module' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:7)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'module' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:7)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:27)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (C:\Users\admin\Desktop\Ti60F225_11.0\Ti60F225_AD2020_HDMI_Display_1.0\src\isp\Dim\RGB2HSV_Correct.v:27)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:33:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:38:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:40:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 15:45:03
+///////////////////////////////////
+
